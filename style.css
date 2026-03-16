@@ -1,0 +1,109 @@
+body{
+font-family:system-ui;
+margin:0;
+background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+min-height:100vh;
+}
+
+header{
+text-align:center;
+color:white;
+padding:25px 10px;
+}
+
+header h1{
+margin:0;
+font-size:26px;
+}
+
+.university{
+margin-top:5px;
+font-size:14px;
+opacity:0.9;
+}
+
+.week-switch{
+margin-top:15px;
+}
+
+button{
+padding:10px 18px;
+margin:5px;
+border:none;
+border-radius:10px;
+background:white;
+color:#4f46e5;
+font-weight:600;
+cursor:pointer;
+}
+
+button.active{
+background:#1e1b4b;
+color:white;
+}
+
+#schedule{
+padding:15px;
+}
+
+.day{
+background:white;
+border-radius:15px;
+padding:15px;
+margin-bottom:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.day.today{
+border:3px solid #6366f1;
+}
+
+.day h2{
+margin:0 0 10px 0;
+color:#4f46e5;
+}
+
+.lesson{
+display:flex;
+align-items:center;
+gap:12px;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+.lesson:last-child{
+border-bottom:none;
+}
+
+.icon{
+font-size:22px;
+}
+
+.lesson-info{
+flex:1;
+}
+
+.subject{
+font-weight:600;
+color:#222;
+}
+
+.teacher{
+font-size:13px;
+color:#666;
+}
+
+.room{
+font-size:13px;
+color:#4f46e5;
+}
+
+.time{
+font-weight:700;
+}
+
+.current{
+background:#e0e7ff;
+border-radius:8px;
+padding:5px;
+}
